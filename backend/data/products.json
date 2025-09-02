@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "name": "Balón de Fútbol",
+    "price": 25.00,
+    "image": "https://via.placeholder.com/150/0000FF/808080?Text=Balon",
+    "stock": 50
+  },
+  {
+    "id": 2,
+    "name": "Camiseta de Entrenamiento",
+    "price": 35.00,
+    "image": "https://via.placeholder.com/150/FF0000/FFFFFF?Text=Camiseta",
+    "stock": 100
+  },
+  {
+    "id": 3,
+    "name": "Canilleras",
+    "price": 15.00,
+    "image": "https://via.placeholder.com/150/008000/FFFFFF?Text=Canilleras",
+    "stock": 75
+  },
+  {
+    "id": 4,
+    "name": "Guantes de Portero",
+    "price": 40.00,
+    "image": "https://via.placeholder.com/150/FFFF00/000000?Text=Guantes",
+    "stock": 30
+  },
+  {
+    "id": 5,
+    "name": "Shorts de Fútbol",
+    "price": 20.00,
+    "image": "https://via.placeholder.com/150/800080/FFFFFF?Text=Shorts",
+    "stock": 120
+  },
+  {
+    "id": 6,
+    "name": "Zapatos de Fútbol",
+    "price": 80.00,
+    "image": "https://via.placeholder.com/150/000000/FFFFFF?Text=Zapatos",
+    "stock": 40
+  }
+]
